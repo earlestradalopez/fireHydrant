@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - FireGuard Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-fire-extinguisher"></i>
+                <span>ARELLANO L.S. FIRE PROTECTION</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="catalog.html" class="nav-link">Catalog</a>
+                <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="container">
+            <h1>Our Portfolio</h1>
+            <p>Protecting properties across Philippines with reliable fire safety solutions</p>
+            <div class="portfolio-stats">
+                <div class="stat">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Compliance Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Filter -->
+    <section class="project-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Projects</button>
+                <button class="filter-btn" data-category="commercial">Commercial</button>
+                <button class="filter-btn" data-category="industrial">Industrial</button>
+                <button class="filter-btn" data-category="residential">Residential</button>
+                <button class="filter-btn" data-category="healthcare">Healthcare</button>
+                <button class="filter-btn" data-category="education">Education</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="portfolio-gallery">
+        <div class="container">
+            <div class="projects-grid">
+
+                <!-- Commercial Projects -->
+                <div class="project-card" data-category="commercial">
+                    <div class="project-image">
+                        <i class="fas fa-building"></i>
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openProject('project1')">
+                                <i class="fas fa-eye"></i>
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Makati Business Center</h3>
+                        <p class="project-location">Makati City, Metro Manila</p>
+                        <p class="project-year">Completed: 2024</p>
+                        <p class="project-description">Complete fire hydrant system installation for 25-story office building including pump room and testing.</p>
+                        <div class="project-features">
+                            <span class="feature">Fire Pumps</span>
+                            <span class="feature">Hydrant Network</span>
+                            <span class="feature">Testing & Certification</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="commercial">
+                    <div class="project-image">
+                        <i class="fas fa-shopping-cart"></i>
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openProject('project2')">
+                                <i class="fas fa-eye"></i>
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>SM Shopping Mall</h3>
+                        <p class="project-location">Quezon City, Metro Manila</p>
+                        <p class="project-year">Completed: 2024</p>
+                        <p class="project-description">Comprehensive fire safety upgrade including hydrant system replacement and expansion.</p>
+                        <div class="project-features">
+                            <span class="feature">System Upgrade</span>
+                            <span class="feature">Mall Complex</span>
+                            <span class="feature">Emergency Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Industrial Projects -->
+                <div class="project-card" data-category="industrial">
+                    <div class="project-image">
+                        <i class="fas fa-industry"></i>
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openProject('project3')">
+                                <i class="fas fa-eye"></i>
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Manufacturing Facility</h3>
+                        <p class="project-location">Laguna, CALABARZON</p>
+                        <p class="project-year">Completed: 2023</p>
+                        <p class="project-description">Industrial fire protection system for automotive parts manufacturing facility.</p>
+                        <div class="project-features">
+                            <span class="feature">Industrial Grade</span>
+                            <span class="feature">High Pressure</span>
+                            <span class="feature">Zone Control</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="industrial">
+                    <div class="project-image">
+                        <i class="fas fa-oil-can"></i>
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openProject('project4')">
+                                <i class="fas fa-eye"></i>
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Petrochemical Plant</h3>
+                        <p class="project-location">Bataan, Central Luzon</p>
+                        <p class="project-year">Completed: 2023</p>
+                        <p class="project-description">Specialized fire suppression system for hazardous chemical processing facility.</p>
+                        <div class="project-features">
+                            <span class="feature">Hazmat Compatible</span>
+                            <span class="feature">Emergency Response</span>
+                            <span class="feature">Automated Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Residential Projects -->
+                <div class="project-card" data-category="residential">
+                    <div class="project-image">
+                        <i class="fas fa-home"></i>
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openProject('project5')">
+                                <i class="fas fa-eye"></i>
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Luxury Condominium</h3>
+                        <p class="project-location">Bonifacio Global City, Taguig</p>
+                        <p class="project-year">Completed: 2024</p>
+                        <p class="project-description">Fire safety system for 40-story residential tower with underground parking.</p>
+                        <div class="project-features">
+                            <span class="feature">Residential Tower</span>
+                            <span class="feature">Parking Protection</span>
+                            <span class="feature">Aesthetic Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="residential">
+                    <div class="project-image">
+                        <i class="fas fa-building"></i>
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openProject('project6')">
+                                <i class="fas fa-eye"></i>
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Residential Complex</h3>
+                        <p class="project-location">Pasig City, Metro Manila</p>
+                        <p class="project-year">Completed: 2023</p>
+                        <p class="project-description">Multi-building residential complex with centralized fire protection system.</p>
+                        <div class="project-features">
+                            <span class="feature">Multi-Building</span>
+                            <span class="feature">Centralized Control</span>
+                            <span class="feature">Community Safety</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Healthcare Projects -->
+                <div class="project-card" data-category="healthcare">
+                    <div class="project-image">
+                        <i class="fas fa-hospital"></i>
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openProject('project7')">
+                                <i class="fas fa-eye"></i>
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Medical Center</h3>
+                        <p class="project-location">Marikina City, Metro Manila</p>
+                        <p class="project-year">Completed: 2024</p>
+                        <p class="project-description">Hospital fire safety system with critical care area protection and emergency protocols.</p>
+                        <div class="project-features">
+                            <span class="feature">Critical Care</span>
+                            <span class="feature">Emergency Protocols</span>
+                            <span class="feature">Patient Safety</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Projects -->
+                <div class="project-card" data-category="education">
+                    <div class="project-image">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openProject('project8')">
+                                <i class="fas fa-eye"></i>
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>University Campus</h3>
+                        <p class="project-location">Diliman, Quezon City</p>
+                        <p class="project-year">Completed: 2023</p>
+                        <p class="project-description">Campus-wide fire protection system upgrade for multiple academic buildings.</p>
+                        <div class="project-features">
+                            <span class="feature">Campus-wide</span>
+                            <span class="feature">Multiple Buildings</span>
+                            <span class="feature">Student Safety</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Compliance -->
+    <section class="certifications">
+        <div class="container">
+            <h2>Certifications & Compliance</h2>
+            <div class="cert-grid">
+                <div class="cert-item">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Fire Safety Certified</h3>
+                    <p>Licensed fire safety contractors with full certification</p>
+                </div>
+                <div class="cert-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Building Code Compliance</h3>
+                    <p>All installations meet National Building Code requirements</p>
+                </div>
+                <div class="cert-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Quality Assurance</h3>
+                    <p>ISO 9001 certified quality management system</p>
+                </div>
+                <div class="cert-item">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Insurance Coverage</h3>
+                    <p>Fully insured with professional liability coverage</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"FireGuard Solutions provided exceptional service for our office building. Professional, reliable, and thorough in their work."</p>
+                        <div class="testimonial-author">
+                            <strong>Maria Santos</strong>
+                            <span>Facility Manager, Makati Business Center</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Their emergency response was outstanding. Quick, professional, and got our systems back online immediately."</p>
+                        <div class="testimonial-author">
+                            <strong>Robert Chen</strong>
+                            <span>Operations Manager, Manufacturing Corp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Excellent maintenance service. They keep our fire safety systems in perfect condition year-round."</p>
+                        <div class="testimonial-author">
+                            <strong>Dr. Jennifer Cruz</strong>
+                            <span>Administrator, Medical Center</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content project-modal-content">
+            <span class="close" onclick="closeProjectModal()">&times;</span>
+            <div id="project-details"></div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Start Your Project?</h2>
+            <p>Join our growing list of satisfied clients</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn btn-primary">Get Your Quote</a>
+                <a href="services.html" class="btn btn-outline">View Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Mobile Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+63123456789" class="mobile-btn">
+            <i class="fas fa-phone"></i>
+            <span>Call</span>
+        </a>
+        <a href="#chat" class="mobile-btn">
+            <i class="fas fa-comments"></i>
+            <span>Chat</span>
+        </a>
+        <a href="contact.html" class="mobile-btn">
+            <i class="fas fa-clipboard-list"></i>
+            <span>RFQ</span>
+        </a>
+        <a href="catalog.html" class="mobile-btn">
+            <i class="fas fa-search"></i>
+            <span>Catalog</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+</html>

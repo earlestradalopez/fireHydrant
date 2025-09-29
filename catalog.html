@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalog - FireGuard Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-fire-extinguisher"></i>
+                <span>ARELLANO L.S. FIRE PROTECTION</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="catalog.html" class="nav-link active">Catalog</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Catalog Hero -->
+    <section class="catalog-hero">
+        <div class="container">
+            <h1>Fire Safety Equipment Catalog</h1>
+            <p>Professional-grade fire hydrant systems, pumps, and accessories</p>
+            <div class="rfq-status">
+                <span>RFQ Cart: </span>
+                <span class="rfq-counter">0</span>
+                <span> items</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="category-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="hydrants">Fire Hydrants</button>
+                <button class="filter-btn" data-category="pumps">Pumps</button>
+                <button class="filter-btn" data-category="valves">Valves</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Catalog -->
+    <section class="products-catalog">
+        <div class="container">
+            <div class="products-grid">
+
+                <!-- Fire Hydrants -->
+                <div class="product-card" data-category="hydrants">
+                    <div class="product-image">
+                        <i class="fas fa-fire-extinguisher"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pillar Fire Hydrant</h3>
+                        <p class="product-specs">2.5" & 4" outlets, 150 PSI working pressure</p>
+                        <p class="product-description">Heavy-duty cast iron construction with bronze internals. Suitable for commercial and industrial applications.</p>
+                        <div class="product-actions">
+                            <button class="btn btn-secondary" onclick="addToRFQ({id: 'PH001', name: 'Pillar Fire Hydrant', category: 'hydrants'})">Add to RFQ</button>
+                            <button class="btn btn-outline" onclick="showSpecs('PH001')">View Specs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="hydrants">
+                    <div class="product-image">
+                        <i class="fas fa-fire-extinguisher"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Wall Mount Hydrant</h3>
+                        <p class="product-specs">1.5" & 2.5" outlets, 175 PSI working pressure</p>
+                        <p class="product-description">Compact design for buildings with limited space. Includes cabinet and hose storage.</p>
+                        <div class="product-actions">
+                            <button class="btn btn-secondary" onclick="addToRFQ({id: 'WH001', name: 'Wall Mount Hydrant', category: 'hydrants'})">Add to RFQ</button>
+                            <button class="btn btn-outline" onclick="showSpecs('WH001')">View Specs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pumps -->
+                <div class="product-card" data-category="pumps">
+                    <div class="product-image">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Electric Fire Pump</h3>
+                        <p class="product-specs">500 GPM, 125 PSI, 75HP motor</p>
+                        <p class="product-description">UL listed electric fire pump with controller. Suitable for high-rise buildings and large facilities.</p>
+                        <div class="product-actions">
+                            <button class="btn btn-secondary" onclick="addToRFQ({id: 'EP001', name: 'Electric Fire Pump', category: 'pumps'})">Add to RFQ</button>
+                            <button class="btn btn-outline" onclick="showSpecs('EP001')">View Specs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pumps">
+                    <div class="product-image">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Diesel Fire Pump</h3>
+                        <p class="product-specs">750 GPM, 150 PSI, diesel engine</p>
+                        <p class="product-description">Reliable diesel-powered fire pump for areas with unstable electrical supply. Includes fuel tank and controls.</p>
+                        <div class="product-actions">
+                            <button class="btn btn-secondary" onclick="addToRFQ({id: 'DP001', name: 'Diesel Fire Pump', category: 'pumps'})">Add to RFQ</button>
+                            <button class="btn btn-outline" onclick="showSpecs('DP001')">View Specs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Valves -->
+                <div class="product-card" data-category="valves">
+                    <div class="product-image">
+                        <i class="fas fa-valve"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Gate Valve</h3>
+                        <p class="product-specs">4" & 6" sizes, 200 PSI rated</p>
+                        <p class="product-description">Bronze gate valve with flanged ends. Suitable for main supply lines and sectional isolation.</p>
+                        <div class="product-actions">
+                            <button class="btn btn-secondary" onclick="addToRFQ({id: 'GV001', name: 'Gate Valve', category: 'valves'})">Add to RFQ</button>
+                            <button class="btn btn-outline" onclick="showSpecs('GV001')">View Specs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="valves">
+                    <div class="product-image">
+                        <i class="fas fa-valve"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Check Valve</h3>
+                        <p class="product-specs">2" to 8" sizes, swing type</p>
+                        <p class="product-description">Prevents backflow in fire protection systems. Bronze construction with replaceable seat.</p>
+                        <div class="product-actions">
+                            <button class="btn btn-secondary" onclick="addToRFQ({id: 'CV001', name: 'Check Valve', category: 'valves'})">Add to RFQ</button>
+                            <button class="btn btn-outline" onclick="showSpecs('CV001')">View Specs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accessories -->
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Hydrant Wrench</h3>
+                        <p class="product-specs">Pentagon head, forged steel</p>
+                        <p class="product-description">Professional hydrant operating wrench. Durable forged steel construction with ergonomic handle.</p>
+                        <div class="product-actions">
+                            <button class="btn btn-secondary" onclick="addToRFQ({id: 'HW001', name: 'Hydrant Wrench', category: 'accessories'})">Add to RFQ</button>
+                            <button class="btn btn-outline" onclick="showSpecs('HW001')">View Specs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <i class="fas fa-gauge"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pressure Gauge</h3>
+                        <p class="product-specs">0-300 PSI, 4" dial</p>
+                        <p class="product-description">Glycerin-filled pressure gauge for system monitoring. Stainless steel case with brass connection.</p>
+                        <div class="product-actions">
+                            <button class="btn btn-secondary" onclick="addToRFQ({id: 'PG001', name: 'Pressure Gauge', category: 'accessories'})">Add to RFQ</button>
+                            <button class="btn btn-outline" onclick="showSpecs('PG001')">View Specs</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- RFQ Summary -->
+    <section class="rfq-summary" id="rfq-summary" style="display: none;">
+        <div class="container">
+            <h2>Request for Quotation</h2>
+            <div class="rfq-items" id="rfq-items"></div>
+            <div class="rfq-actions">
+                <button class="btn btn-primary" onclick="proceedToRFQ()">Proceed to RFQ Form</button>
+                <button class="btn btn-outline" onclick="clearRFQ()">Clear Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Bundles -->
+    <section class="service-bundles">
+        <div class="container">
+            <h2>Complete Service Packages</h2>
+            <div class="bundles-grid">
+                <div class="bundle-card">
+                    <h3>Installation Package</h3>
+                    <ul>
+                        <li>Complete hydrant system installation</li>
+                        <li>Pressure testing & certification</li>
+                        <li>1-year warranty</li>
+                        <li>Documentation package</li>
+                    </ul>
+                    <a href="contact.html?service=installation" class="btn btn-primary">Request Quote</a>
+                </div>
+                <div class="bundle-card">
+                    <h3>Maintenance Package</h3>
+                    <ul>
+                        <li>Annual maintenance contract</li>
+                        <li>Quarterly inspections</li>
+                        <li>Emergency repair coverage</li>
+                        <li>Compliance reporting</li>
+                    </ul>
+                    <a href="contact.html?service=maintenance" class="btn btn-primary">Request Quote</a>
+                </div>
+                <div class="bundle-card">
+                    <h3>Complete System</h3>
+                    <ul>
+                        <li>Design & engineering</li>
+                        <li>Equipment supply</li>
+                        <li>Installation & testing</li>
+                        <li>5-year service contract</li>
+                    </ul>
+                    <a href="contact.html?service=complete" class="btn btn-primary">Request Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Modal -->
+    <div class="modal" id="specs-modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="specs-content"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Mobile Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+63123456789" class="mobile-btn">
+            <i class="fas fa-phone"></i>
+            <span>Call</span>
+        </a>
+        <a href="#chat" class="mobile-btn">
+            <i class="fas fa-comments"></i>
+            <span>Chat</span>
+        </a>
+        <a href="contact.html" class="mobile-btn">
+            <i class="fas fa-clipboard-list"></i>
+            <span>RFQ</span>
+            <span class="rfq-counter mobile-counter">0</span>
+        </a>
+        <a href="catalog.html" class="mobile-btn active">
+            <i class="fas fa-search"></i>
+            <span>Catalog</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="catalog.js"></script>
+</body>
+</html>

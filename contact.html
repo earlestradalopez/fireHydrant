@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - FireGuard Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-fire-extinguisher"></i>
+                <span>ARELLANO L.S. FIRE PROTECTION</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="catalog.html" class="nav-link">Catalog</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>Ready to secure your property? Contact our fire safety experts today</p>
+        </div>
+    </section>
+
+    <!-- Contact Options -->
+    <section class="contact-options">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card emergency">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Emergency Repair</h3>
+                    <p>24/7 emergency service for immediate assistance</p>
+                    <a href="tel:+63123456789" class="btn btn-emergency">Call Now: +63-123-456-789</a>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>Speak directly with our team</p>
+                    <a href="tel:+6321234567" class="btn btn-primary">Call: +63-2-123-4567</a>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>Send us your inquiry anytime</p>
+                    <a href="mailto:info@fireguard.ph" class="btn btn-secondary">Email Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2 id="form-title">Contact Form</h2>
+                    <p id="form-description">Fill out the form below and we'll get back to you within 24 hours</p>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="inquiry-type">Type of Inquiry *</label>
+                        <select id="inquiry-type" name="inquiry-type" required>
+                            <option value="">Select inquiry type</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="quote">Request Quote</option>
+                            <option value="rfq">RFQ Submission</option>
+                            <option value="installation">Installation Service</option>
+                            <option value="maintenance">Maintenance Contract</option>
+                            <option value="emergency">Emergency Repair</option>
+                            <option value="inspection">Inspection Booking</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">First Name *</label>
+                            <input type="text" id="first-name" name="first-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Last Name *</label>
+                            <input type="text" id="last-name" name="last-name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company">Company/Organization *</label>
+                        <input type="text" id="company" name="company" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Project Location</label>
+                        <input type="text" id="location" name="location" placeholder="City, Province">
+                    </div>
+
+                    <!-- RFQ Items Section (hidden by default) -->
+                    <div id="rfq-items-section" class="form-group" style="display: none;">
+                        <label>Selected Items from Catalog</label>
+                        <div id="rfq-items-display"></div>
+                    </div>
+
+                    <!-- Service Specific Fields -->
+                    <div id="service-fields" style="display: none;">
+                        <div class="form-group">
+                            <label for="project-type">Project Type</label>
+                            <select id="project-type" name="project-type">
+                                <option value="">Select project type</option>
+                                <option value="new-construction">New Construction</option>
+                                <option value="renovation">Renovation/Upgrade</option>
+                                <option value="replacement">Equipment Replacement</option>
+                                <option value="expansion">System Expansion</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="building-type">Building Type</label>
+                            <select id="building-type" name="building-type">
+                                <option value="">Select building type</option>
+                                <option value="commercial">Commercial Office</option>
+                                <option value="industrial">Industrial Facility</option>
+                                <option value="residential">Residential Complex</option>
+                                <option value="retail">Retail/Shopping Center</option>
+                                <option value="warehouse">Warehouse/Storage</option>
+                                <option value="hospital">Hospital/Healthcare</option>
+                                <option value="school">Educational Facility</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="timeline">Project Timeline</label>
+                            <select id="timeline" name="timeline">
+                                <option value="">Select timeline</option>
+                                <option value="immediate">Immediate (within 1 week)</option>
+                                <option value="urgent">Urgent (within 1 month)</option>
+                                <option value="normal">Normal (1-3 months)</option>
+                                <option value="planning">Planning phase (3+ months)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Maintenance Contract Fields -->
+                    <div id="maintenance-fields" style="display: none;">
+                        <div class="form-group">
+                            <label for="maintenance-type">Maintenance Frequency</label>
+                            <select id="maintenance-type" name="maintenance-type">
+                                <option value="">Select frequency</option>
+                                <option value="monthly">Monthly</option>
+                                <option value="quarterly">Quarterly</option>
+                                <option value="annual">Annual</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="current-system">Current System Details</label>
+                            <textarea id="current-system" name="current-system" rows="3" placeholder="Describe your current fire safety system"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message/Additional Details *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Please provide details about your requirements, project scope, or any specific questions you have."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Budget Range (Optional)</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select budget range</option>
+                            <option value="under-100k">Under ₱100,000</option>
+                            <option value="100k-500k">₱100,000 - ₱500,000</option>
+                            <option value="500k-1m">₱500,000 - ₱1,000,000</option>
+                            <option value="1m-5m">₱1,000,000 - ₱5,000,000</option>
+                            <option value="over-5m">Over ₱5,000,000</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Request
+                        </button>
+                        <button type="button" class="btn btn-outline" onclick="resetForm()">
+                            Clear Form
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Chat Options -->
+    <section class="chat-options">
+        <div class="container">
+            <h2>Instant Communication</h2>
+            <div class="chat-grid">
+                <a href="https://m.me/fireguard" class="chat-btn facebook" target="_blank">
+                    <i class="fab fa-facebook-messenger"></i>
+                    <span>Facebook Messenger</span>
+                </a>
+                <a href="https://wa.me/63123456789" class="chat-btn whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="viber://chat?number=63123456789" class="chat-btn viber" target="_blank">
+                    <i class="fab fa-viber"></i>
+                    <span>Viber</span>
+                </a>
+                <a href="tel:+63123456789" class="chat-btn phone">
+                    <i class="fas fa-phone"></i>
+                    <span>Direct Call</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Information -->
+    <section class="office-info">
+        <div class="container">
+            <div class="office-grid">
+                <div class="office-details">
+                    <h2>Our Office</h2>
+                    <div class="office-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Fire Safety Street<br>Makati City, Metro Manila<br>Philippines 1200</p>
+                        </div>
+                    </div>
+                    <div class="office-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Business Hours</h3>
+                            <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: Emergency calls only</p>
+                        </div>
+                    </div>
+                    <div class="office-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <h3>Emergency Service</h3>
+                            <p>24/7 emergency repair service available<br>Average response time: 2 hours</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="office-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map"></i>
+                        <p>Interactive map would be embedded here using Google Maps or similar service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Mobile Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+63123456789" class="mobile-btn">
+            <i class="fas fa-phone"></i>
+            <span>Call</span>
+        </a>
+        <a href="#chat" class="mobile-btn">
+            <i class="fas fa-comments"></i>
+            <span>Chat</span>
+        </a>
+        <a href="contact.html" class="mobile-btn active">
+            <i class="fas fa-clipboard-list"></i>
+            <span>RFQ</span>
+        </a>
+        <a href="catalog.html" class="mobile-btn">
+            <i class="fas fa-search"></i>
+            <span>Catalog</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

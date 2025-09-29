@@ -1,0 +1,84 @@
+🔥 Fire Hydrant Business Site (Mobile-First Design)
+1. Homepage
+
+Hero banner with fire-safety theme (red + blue accents).
+
+Tagline: “Reliable Fire Hydrant Installation & Maintenance Across Luzon.”
+
+Quick action buttons: Request a Quote | Book Inspection | Browse Catalog
+
+Highlights of services (installation, testing, maintenance, emergency repair).
+
+Client trust signals: certifications, years in service, safety compliance.
+
+2. Services Page
+
+Installation & Testing – details with CTA Request Installation.
+
+Annual Maintenance Contracts – dedicated section with CTA Request a Plan.
+
+Emergency Repair Services – 24/7 contact CTA (phone + chat).
+
+3. BOQ Catalog (Hidden Pricing)
+
+Catalog displays products & services categories (pumps, hydrant accessories, valves).
+
+Items shown with specifications but no public prices.
+
+Options per item:
+
+Add to RFQ Cart (quote request)
+
+Add to Cart (service bundle checkout, but final price given after confirmation)
+
+4. Quotation / Booking Flow
+
+Customer browses catalog → selects items or services → fills out RFQ form → submits.
+
+Backend: Your team receives RFQ → prepares estimate → sends via email/chat.
+
+No online payments (quotation-based only).
+
+5. Portfolio / Case Studies
+
+Photo gallery of past projects (installation sites, hydrant systems, building compliance).
+
+Each project with short description: “Fire Hydrant System installed in Quezon City, 2024 – full testing & certification.”
+
+6. Contact & Support
+
+Options:
+
+Live Chat Integration (Messenger, WhatsApp, Viber)
+
+Contact Form (name, company, project type, location)
+
+Phone & Email (tap-to-call / tap-to-email on mobile)
+
+Emergency button: “Call for Immediate Repair”
+
+7. About Us
+
+Company background, mission, certifications, and safety compliance.
+
+Team profiles (optional).
+
+8. Mobile-first Design Style
+
+Corporate, professional B2B layout with red/blue color branding.
+
+Minimalist navigation: Home | Services | Catalog | Portfolio | Contact.
+
+Sticky bottom bar on mobile with Quick Actions:
+
+📞 Call | 💬 Chat | 📋 RFQ | 🔎 Catalog
+
+9. Additional Features
+
+RFQ tracking system (customers get RFQ ID to check status).
+
+Maintenance contract form (clients choose service frequency: monthly/quarterly/yearly).
+
+Blog/Knowledge base (fire safety tips, compliance updates, hydrant care).
+
+✅ With this structure, your site works as both a service booking platform + hidden-price catalog. Customers can request services OR build an RFQ from your BOQ catalog.
